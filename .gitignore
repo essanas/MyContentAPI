@@ -1,0 +1,15 @@
+# Ignorer les fichiers système et Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+venv/
+.DS_Store
+
+# Ignorer les secrets Azure
+local.settings.json
+
+# --- BLOQUER LE GROS FICHIER POUR GITHUB ---
+*.pkl
+reco_artifacts.pkl
+data/
